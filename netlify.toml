@@ -1,0 +1,13 @@
+# Plain static site: a single self-contained HTML page (Tailwind, Lucide and
+# QRCode.js are loaded from CDNs), so there is nothing to install or compile.
+[build]
+  publish = "Everest Coffee Beans"
+  command = ""
+
+# The page is named index.htm rather than index.html, and Netlify only serves
+# index.html as a folder's default page. Rewrite the root to it so the site
+# loads at "/".
+[[redirects]]
+  from = "/"
+  to = "/index.htm"
+  status = 200
